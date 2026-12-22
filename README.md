@@ -27,13 +27,3 @@ Me chamo Nicolas Alves, sou estudante e apaixonado por tecnologia e desenvolvime
 </p>
 
 ---
-
-### 📊 Estatísticas
-
-<p>
-    <img align="left" alt="GitHub Stats" height="180" src="https://github-readme-stats.vercel.app/api?username=nicolasalves17&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"/>
-
-    <img align="left" alt="Linguagens mais utilizadas" height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nicolasalves17&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"/>
-</p>
-
-<br clear="left"/>
