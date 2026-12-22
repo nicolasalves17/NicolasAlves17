@@ -8,7 +8,11 @@ Me chamo Nicolas Alves, sou estudante e apaixonado por tecnologia e desenvolvime
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40">
+</p> 🤖 Linguagens e Tecnologias
 
 \<p align="left">
 &#x20;   \<img alt="HTML5" title="HTML5" width="40px" src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)"/>
